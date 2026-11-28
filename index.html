@@ -16,7 +16,9 @@
   .rank { display: inline-block; background: var(--teal); color: white; width: 2rem; height: 2rem; border-radius: 50%; text-align: center; line-height: 2rem; font-weight: bold; margin-right: 0.5rem; }
   h2 { margin: 0 0 0.5rem; font-size: 1.5rem; display: flex; align-items: center; }
   .price { font-size: 1.4rem; color: var(--teal); font-weight: bold; }
-  .miles { color: var(--muted); }
+  .miles { color: var(--muted); margin-bottom: 0.75rem; }
+  .listing-btn { display: inline-block; background: var(--teal); color: white !important; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 1.05rem; margin: 0.75rem 0; }
+  .listing-btn:hover { background: #16554e; }
   table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
   th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid var(--border); }
   th { background: #f8f6f2; }
@@ -25,7 +27,9 @@
   .pros ul, .cons ul { margin: 0.5rem 0; padding-left: 1.2rem; }
   footer { text-align: center; margin-top: 3rem; padding: 2rem; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
   a { color: var(--teal); }
-  .sources { font-size: 0.85rem; color: var(--muted); }
+  .search-bar { background: #fff; padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; text-align: center; }
+  .search-bar a { display: inline-block; margin: 0.4rem; padding: 0.5rem 1rem; background: #f0ece4; border-radius: 4px; text-decoration: none; color: var(--ink); }
+  .search-bar a:hover { background: #e8e2d8; }
   @media (max-width: 600px) { h1 { font-size: 1.7rem; } .card { padding: 1rem; } }
 </style>
 </head>
@@ -33,107 +37,132 @@
 <header>
   <h1>Dependable Vehicles Under $5,000</h1>
   <div class="subtitle">Huntsville & Madison County, Alabama area</div>
-  <div class="subtitle">Compiled November 28, 2026</div>
+  <div class="subtitle">Updated November 28, 2026 — Direct links to active posts</div>
 </header>
+
 <div class="disclaimer">
-  <strong>Important:</strong> Used car listings change rapidly. Always verify current availability, get a pre-purchase inspection (PPI) by an independent mechanic, run a CARFAX or AutoCheck report, check the title status in person, and test drive. High-mileage vehicles under $5k are common; service history and recent maintenance matter more than the odometer alone. Estimated fuel costs assume ~12,000 miles/year and ~$3.20/gallon regular gas in the Huntsville area (AAA/Costco data as of late Nov 2026).
+  <strong>Important:</strong> Listings change fast. Always verify the car is still available, get a pre-purchase inspection (PPI), run a CARFAX/AutoCheck, and check the title in person. High-mileage cars under $5k are normal here. Fuel estimates assume 12,000 miles/year and ~$3.20/gallon regular gas.
 </div>
-<section>
-  <h2>Market Context</h2>
-  <p>In the Huntsville / Madison County area, solid under-$5,000 options are typically 2005–2014 models with 120k–220k miles. The most dependable platforms at this budget remain older Toyotas and Hondas (Camry, Corolla, Civic, Accord, 4Runner), followed by certain Mazdas and well-maintained Kias/Hyundais. Avoid known problem years (e.g., some 2012–2015 Kia/Hyundai engines with connecting-rod issues, dual-clutch Focuses). Private sellers on Craigslist and Facebook Marketplace can offer better prices but require more due diligence than dealers.</p>
-  <p>Sources checked: CarGurus, Autotrader, CARFAX, Craigslist (Huntsville), Facebook Marketplace snippets, local dealer inventories (Bentley Hyundai, Lowery Brothers, etc.).</p>
-</section>
+
+<div class="search-bar">
+  <strong>Live searches:</strong><br>
+  <a href="https://huntsville.craigslist.org/search/cta?max_price=5000&purveyor=owner" target="_blank">Craigslist under $5k (owner)</a>
+  <a href="https://huntsville.craigslist.org/search/cta?max_price=5000&query=honda%20OR%20toyota" target="_blank">Craigslist Honda/Toyota under $5k</a>
+  <a href="https://www.facebook.com/marketplace/category/vehicles?minPrice=500&maxPrice=5000&query=honda%20toyota%20accord%20camry%20civic%20corolla&radius=40&exact=false" target="_blank">Facebook Marketplace</a>
+  <a href="https://www.cargurus.com/Cars/spt-cars-under-5000-Huntsville_L278" target="_blank">CarGurus under $5k</a>
+  <a href="https://www.autotrader.com/cars-for-sale/cars-under-5000/huntsville-al" target="_blank">Autotrader under $5k</a>
+</div>
+
 <div class="card">
-  <h2><span class="rank">1</span> 2007 Honda Accord EX-L (approx.)</h2>
-  <div class="price">~$4,450</div>
-  <div class="miles">Capshaw, AL (near Madison County) • Craigslist listing</div>
-  <p><strong>Why ranked #1:</strong> Honda Accord of this era is a reliability benchmark. Simple, durable 4-cylinder or V6 options, excellent parts availability, and a strong track record past 200k–250k miles with basic maintenance.</p>
+  <h2><span class="rank">1</span> 2007 Honda Accord EX-L</h2>
+  <div class="price">$4,450</div>
+  <div class="miles">155,456 miles • Capshaw (near Madison) • Rebuilt title</div>
+  <a class="listing-btn" href="https://www.craigslist.org/view/d/huntsville-2007-honda-accord-exl/rbRjPYBNWT8F7vGr7NBSuM" target="_blank">→ View Craigslist Post</a>
+  <p><strong>Why #1:</strong> Classic midsize Honda reliability. 4-cylinder, ~33+ mpg, recent new rotors/pads and battery. Loaded with sunroof and heated seats. Condition listed as excellent. Rebuilt title is the main flag — verify carefully and get a PPI.</p>
   <table>
-    <tr><th>Fuel economy</th><td>~21–24 city / 30–34 hwy mpg (approx.)</td></tr>
-    <tr><th>Est. annual fuel (12k mi)</th><td>~$1,150–1,400</td></tr>
-    <tr><th>Maintenance / durability</th><td>Low long-term cost. Timing chain or belt depending on engine; generally bulletproof when maintained.</td></tr>
-    <tr><th>Title / history notes</th><td>Verify clean title, accident history, and service records. High mileage is expected.</td></tr>
+    <tr><th>Fuel economy</th><td>~21–24 city / 30–34 hwy</td></tr>
+    <tr><th>Est. annual fuel</th><td>~$1,150–1,400</td></tr>
+    <tr><th>Durability</th><td>Excellent long-term. These Accords routinely pass 250k+ with basic care.</td></tr>
   </table>
-  <div class="pros"><strong>Pros:</strong><ul><li>Legendary Honda reliability and longevity</li><li>Comfortable midsize sedan</li><li>Cheap, widely available parts</li><li>Strong residual value relative to peers</li></ul></div>
-  <div class="cons"><strong>Cons:</strong><ul><li>May have higher miles</li><li>Private sale — no dealer warranty</li><li>Confirm exact year/miles/VIN on listing</li></ul></div>
-  <p class="sources">Listing reference from Huntsville Craigslist search (Nov 2026). Contact seller promptly.</p>
+  <div class="pros"><strong>Pros:</strong><ul><li>Proven Honda longevity</li><li>Strong fuel economy</li><li>Recent brakes and battery</li><li>Comfortable, well-equipped</li></ul></div>
+  <div class="cons"><strong>Cons:</strong><ul><li>Rebuilt title</li><li>Private sale, no warranty</li><li>155k miles</li></ul></div>
 </div>
+
 <div class="card">
-  <h2><span class="rank">2</span> 2004 Toyota 4Runner</h2>
-  <div class="price">~$3,995</div>
-  <div class="miles">Madison, AL • Craigslist</div>
-  <p><strong>Why ranked high:</strong> The 4th-gen 4Runner (especially 4.0L V6) is one of the most durable SUVs ever made. Many exceed 300k miles. Excellent for local Alabama roads and occasional hauling.</p>
+  <h2><span class="rank">2</span> 2003 Toyota 4Runner Limited 4x4 V8</h2>
+  <div class="price">$3,900</div>
+  <div class="miles">300,900 miles • Huntsville, AL • Good condition</div>
+  <a class="listing-btn" href="https://www.craigslist.org/view/d/huntsville-2003-toyota-4runner/rcMDwuzvew12BebCMBpx3H" target="_blank">→ View Craigslist Post</a>
+  <p><strong>Why high:</strong> One of the most durable SUVs ever made. Seller just put over $3,500 into it (timing/serpentine belts, water pump, control arms, transmission service). Receipts in hand. Runs great, good tires. High miles are expected on these; recent major work is a big plus.</p>
   <table>
-    <tr><th>Fuel economy</th><td>~15–18 city / 20–22 hwy mpg</td></tr>
-    <tr><th>Est. annual fuel (12k mi)</th><td>~$1,750–2,100</td></tr>
-    <tr><th>Maintenance / durability</th><td>Very high durability. Watch for rust (frame), timing chain tensioners, and suspension bushings at high miles.</td></tr>
-    <tr><th>Title / history notes</th><td>Confirm 4WD vs 2WD, service history, and frame condition (critical in the South).</td></tr>
+    <tr><th>Fuel economy</th><td>~14–16 city / 18–20 hwy (V8)</td></tr>
+    <tr><th>Est. annual fuel</th><td>~$1,900–2,300</td></tr>
+    <tr><th>Durability</th><td>Exceptional. Many 4Runners exceed 300–400k miles.</td></tr>
   </table>
-  <div class="pros"><strong>Pros:</strong><ul><li>Exceptional longevity and off-road capability</li><li>Strong resale even at high miles</li><li>Simple, proven powertrain</li><li>Practical for families or utility</li></ul></div>
-  <div class="cons"><strong>Cons:</strong><ul><li>Thirstier on gas than a sedan</li><li>Higher maintenance on suspension/steering at age</li><li>Potential rust or neglected examples</li></ul></div>
+  <div class="pros"><strong>Pros:</strong><ul><li>Bulletproof Toyota reliability</li><li>Recent major maintenance with receipts</li><li>4x4 capability</li><li>Strong resale even at high miles</li></ul></div>
+  <div class="cons"><strong>Cons:</strong><ul><li>Very high mileage (301k)</li><li>Thirsty on gas</li><li>Check frame for rust</li></ul></div>
 </div>
+
 <div class="card">
-  <h2><span class="rank">3</span> 2012 Kia Soul Base</h2>
-  <div class="price">~$4,149–4,549</div>
-  <div class="miles">184,272 mi • Huntsville, AL (Bentley Hyundai, ~2 mi)</div>
-  <p>Local dealer listing. 1.6L I4, 6-speed auto, ~25/30 mpg. Practical hatchback with good visibility and cargo space.</p>
+  <h2><span class="rank">3</span> 2006 Toyota Matrix XR AWD</h2>
+  <div class="price">$4,450</div>
+  <div class="miles">130,000 miles • Capshaw • Clean title</div>
+  <a class="listing-btn" href="https://www.craigslist.org/view/d/huntsville-2006-toyota-matrix-xr-awd/3EBKEAyhMLs1WRvxbq543o" target="_blank">→ View Craigslist Post</a>
+  <p>Like-new condition per seller. AWD, auto, 30+ mpg, AC, all factory, unsmoked. Lower miles than most options in this price range. Practical hatchback.</p>
   <table>
-    <tr><th>Fuel economy</th><td>25 city / 30 hwy (combined ~27)</td></tr>
-    <tr><th>Est. annual fuel (12k mi)</th><td>~$1,420</td></tr>
-    <tr><th>Maintenance / durability</th><td>Mixed. Some 2012–2013 Gamma 1.6L engines had oil consumption / connecting-rod issues (Kia warranty extensions and class actions). Check oil level carefully and for knocking. Otherwise parts are inexpensive.</td></tr>
-    <tr><th>Title / history notes</th><td>Dealer listing; request CARFAX. High miles for the year.</td></tr>
+    <tr><th>Fuel economy</th><td>~25–28 city / 30–34 hwy</td></tr>
+    <tr><th>Est. annual fuel</th><td>~$1,200–1,400</td></tr>
+    <tr><th>Durability</th><td>Very good (Corolla-based platform).</td></tr>
   </table>
-  <div class="pros"><strong>Pros:</strong><ul><li>Very local (Huntsville dealer)</li><li>Fun, practical hatchback styling</li><li>Good fuel economy for size</li><li>Dealer can often facilitate financing or inspection</li></ul></div>
-  <div class="cons"><strong>Cons:</strong><ul><li>Known engine concerns in this generation</li><li>184k miles is high — expect upcoming maintenance (suspension, cats, etc.)</li><li>Interior plastics can rattle</li></ul></div>
-  <p class="sources">VIN example from listings: KNDJT2A52C7470432. Confirm current status with Bentley Hyundai.</p>
+  <div class="pros"><strong>Pros:</strong><ul><li>Relatively low miles</li><li>Clean title</li><li>AWD and good fuel economy</li><li>Toyota reliability</li></ul></div>
+  <div class="cons"><strong>Cons:</strong><ul><li>Smaller and less refined than an Accord</li><li>Private sale</li></ul></div>
 </div>
+
 <div class="card">
-  <h2><span class="rank">4</span> 2004 Hyundai Santa Fe</h2>
-  <div class="price">~$3,000</div>
-  <div class="miles">121,115 mi • Athens, AL (~20 mi from Huntsville)</div>
-  <p>Lower mileage for the price. 2.7L V6, automatic. Decent midsize SUV for the era.</p>
+  <h2><span class="rank">4</span> 2012 Hyundai Santa Fe SE</h2>
+  <div class="price">$3,500</div>
+  <div class="miles">268,778 miles • Huntsville, AL</div>
+  <a class="listing-btn" href="https://www.craigslist.org/view/d/huntsville-2012-hyundai-sante-fe-se/2TKpjyd16JLgDjg6aeL7A3" target="_blank">→ View Craigslist Post</a>
+  <p>Spacious midsize SUV, good condition per listing. Practical daily driver. High miles mean you should budget for upcoming maintenance.</p>
   <table>
-    <tr><th>Fuel economy</th><td>~18 city / 24 hwy</td></tr>
-    <tr><th>Est. annual fuel</th><td>~$1,600–1,800</td></tr>
-    <tr><th>Maintenance / durability</th><td>Reasonable if maintained. Watch for transmission issues common to some Hyundai V6s of the period and rust.</td></tr>
-    <tr><th>Title / history notes</th><td>CARFAX noted no accident or damage in some listings; 3+ owners, 21 service records. Verify.</td></tr>
+    <tr><th>Fuel economy</th><td>~19–21 city / 25–27 hwy</td></tr>
+    <tr><th>Est. annual fuel</th><td>~$1,500–1,700</td></tr>
+    <tr><th>Durability</th><td>Average to good if well maintained. Check for any engine or transmission issues.</td></tr>
   </table>
-  <div class="pros"><strong>Pros:</strong><ul><li>Relatively low miles for under $3k</li><li>SUV practicality</li><li>Close to Huntsville (Athens)</li></ul></div>
-  <div class="cons"><strong>Cons:</strong><ul><li>Older design and potential transmission wear</li><li>Fuel economy only average</li><li>Confirm exact condition and title</li></ul></div>
+  <div class="pros"><strong>Pros:</strong><ul><li>Roomy SUV</li><li>Lowest price of the top group</li><li>Local</li></ul></div>
+  <div class="cons"><strong>Cons:</strong><ul><li>Very high miles</li><li>Hyundai of this era is less bulletproof than Toyota/Honda</li></ul></div>
 </div>
+
 <div class="card">
-  <h2><span class="rank">5</span> Other Notable Options</h2>
-  <ul>
-    <li><strong>2013 Nissan Sentra</strong> — ~166k mi, ~$2,000 private seller (very cheap; check CVT transmission carefully — some Nissan CVTs of this era are problematic).</li>
-    <li><strong>2005 Saturn Vue</strong> — 130k mi, ~$2,900 at Lowery Brothers (Boaz, ~45 mi). Simple, but Saturn parts support is limited.</li>
-    <li><strong>Older Toyota Camry / Corolla / Honda Civic</strong> — If a clean 2006–2011 example appears under $5k with service history, prioritize it above most other brands. These are the gold standard for dependability at this budget.</li>
-  </ul>
-  <p>Facebook Marketplace has many high-mileage Nissans and Hondas listed under $3k; treat extremely low prices as potential red flags (scams, salvage titles, or mechanical issues) and always meet in a public place and verify the title.</p>
+  <h2><span class="rank">5</span> 2004 Toyota 4Runner</h2>
+  <div class="price">$3,995</div>
+  <div class="miles">262,649 miles • Madison, AL • Clean title</div>
+  <a class="listing-btn" href="https://www.craigslist.org/view/d/madison-2004-toyota-4runner/e2drDcZoENMWBgUuMCGBHg" target="_blank">→ View Craigslist Post</a>
+  <p>Listed at a Madison location (Hwy 72). Clean title, RWD, condition fair. Another high-mileage 4Runner — inspect carefully for suspension and frame condition.</p>
+  <table>
+    <tr><th>Fuel economy</th><td>~15–18 city / 20–22 hwy</td></tr>
+    <tr><th>Est. annual fuel</th><td>~$1,750–2,100</td></tr>
+    <tr><th>Durability</th><td>Excellent platform if not neglected.</td></tr>
+  </table>
+  <div class="pros"><strong>Pros:</strong><ul><li>Toyota 4Runner durability</li><li>Clean title</li><li>Local (Madison)</li></ul></div>
+  <div class="cons"><strong>Cons:</strong><ul><li>High miles, fair condition</li><li>Likely needs work</li><li>RWD (not 4x4)</li></ul></div>
 </div>
+
+<div class="card">
+  <h2><span class="rank">6</span> 2006 Honda Pilot (project)</h2>
+  <div class="price">$1,600</div>
+  <div class="miles">150,000 miles • Monrovia</div>
+  <a class="listing-btn" href="https://www.craigslist.org/view/d/harvest-2006-honda-pilot/8iUfvdK4GBoYFEhWvLknfv" target="_blank">→ View Craigslist Post</a>
+  <p>Does not run — broken timing belt. Clean title, interior/exterior very good. Cheap project for someone who can fix the timing belt (or pay a shop). Buyer must tow it.</p>
+  <div class="pros"><strong>Pros:</strong><ul><li>Very low price</li><li>Honda Pilot platform is solid</li><li>Clean title</li></ul></div>
+  <div class="cons"><strong>Cons:</strong><ul><li>Does not run</li><li>Needs timing belt job + possible related work</li><li>Must arrange towing</li></ul></div>
+</div>
+
 <section class="card">
-  <h2>Comparison Summary</h2>
+  <h2>Quick Comparison</h2>
   <table>
-    <tr><th>Vehicle</th><th>Est. Price</th><th>Miles</th><th>MPG (approx)</th><th>Dependability</th><th>Fuel Cost Rank</th></tr>
-    <tr><td>2007 Honda Accord</td><td>~$4,450</td><td>High</td><td>25–32</td><td>Excellent</td><td>Best</td></tr>
-    <tr><td>2004 Toyota 4Runner</td><td>~$3,995</td><td>Varies</td><td>16–21</td><td>Excellent</td><td>Higher</td></tr>
-    <tr><td>2012 Kia Soul</td><td>~$4,150</td><td>184k</td><td>25–30</td><td>Fair–Good (engine watch)</td><td>Good</td></tr>
-    <tr><td>2004 Hyundai Santa Fe</td><td>~$3,000</td><td>121k</td><td>18–24</td><td>Good</td><td>Average</td></tr>
+    <tr><th>Vehicle</th><th>Price</th><th>Miles</th><th>Title</th><th>Best For</th></tr>
+    <tr><td>2007 Accord EX-L</td><td>$4,450</td><td>155k</td><td>Rebuilt</td><td>Daily driver / best overall reliability bet</td></tr>
+    <tr><td>2003 4Runner V8 4x4</td><td>$3,900</td><td>301k</td><td>Likely clean</td><td>Utility / high-mileage proven platform with recent work</td></tr>
+    <tr><td>2006 Matrix AWD</td><td>$4,450</td><td>130k</td><td>Clean</td><td>Lower miles + AWD + efficiency</td></tr>
+    <tr><td>2012 Santa Fe</td><td>$3,500</td><td>269k</td><td>—</td><td>Cheapest roomy SUV</td></tr>
+    <tr><td>2004 4Runner</td><td>$3,995</td><td>263k</td><td>Clean</td><td>Backup 4Runner option</td></tr>
   </table>
-  <p><strong>Overall ranking rationale:</strong> Prioritized proven longevity platforms (Honda/Toyota) with local availability, then value and practicality, while flagging known issues. The best “dependable” buy is almost always a well-documented older Toyota or Honda over a cheaper but riskier alternative.</p>
 </section>
+
 <section class="card">
   <h2>Recommended Next Steps</h2>
   <ol>
-    <li>Search current listings on <a href="https://www.cargurus.com/Cars/spt-cars-under-5000-Huntsville_L278" target="_blank">CarGurus</a>, <a href="https://www.autotrader.com/cars-for-sale/cars-under-5000/huntsville-al" target="_blank">Autotrader</a>, and Craigslist Huntsville.</li>
-    <li>Filter for clean titles and request service records.</li>
-    <li>Always get an independent PPI (~$150–250) before buying.</li>
-    <li>Budget $500–1,500 for immediate maintenance (fluids, brakes, tires, suspension) on any high-mileage car.</li>
-    <li>Check Alabama title and lien status at purchase.</li>
+    <li>Click the green buttons above to open the actual posts and contact sellers today.</li>
+    <li>Always get an independent pre-purchase inspection.</li>
+    <li>Run a vehicle history report and verify the title status in person.</li>
+    <li>Budget $500–1,500 for immediate maintenance on any high-mileage car.</li>
   </ol>
 </section>
+
 <footer>
-  <p>This is a research snapshot compiled from public listings on November 28, 2026. Not an offer to sell. Always verify independently.</p>
-  <p>Created for personal use in the Huntsville / Madison County area. Share freely.</p>
+  <p>Research snapshot from public Craigslist listings as of November 28, 2026. Not an offer to sell. Verify everything independently.</p>
+  <p>Share this page freely. GitHub Pages link works once enabled in repo settings.</p>
 </footer>
 </body>
 </html>
